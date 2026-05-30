@@ -1,0 +1,6 @@
+@GroceryStore_HostAddress = http://localhost:5023
+
+GET {{GroceryStore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
